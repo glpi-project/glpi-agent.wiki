@@ -74,7 +74,7 @@ Using the snap configuration, the command `snapcraft` will:
  - extract the snap file for your architecture
  - install the snap with the following command replacing [version] & [arch] to match the included snap:
 ```
-snap install --dangerous --classic glpi-agent-[version]_[arch].snap
+sudo snap install --dangerous --classic glpi-agent-[version]_[arch].snap
 ```
 
 To build your own snap package, you'll have to:
