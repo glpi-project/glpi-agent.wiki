@@ -11,10 +11,17 @@ It was initially forked from FusionInventory Agent v2.6 but includes many featur
  * WSL virtualization support on win32
  * Fixed snap inventory on linux
  * Bug fixes and other minor features are listed in the [changelog](https://raw.githubusercontent.com/glpi-project/glpi-agent/develop/Changes)
+ * New ToolBox dedicated web interface to:
+   * start local inventory task or NetDiscovery and NetInventory tasks
+   * manage dedicated credentials and IP ranges
+   * manage new MibSupport Configuration plugin permitting to dynamically update a SNMP inventory
+   * manage CustomFields configuration provided by [dedicated FusionInventory plugin update](https://github.com/fusioninventory/fusioninventory-for-glpi/pull/3049)
+   * basically list inventory, netdiscovery and netinventory results with CustomFields support
+   * create and download an archive will all generated inventories for later usage with injector
+ * Enhanced MibSupport to support Configuration plugin managed via ToolBox
 
 Some features are still in development (as of the time of this writing):
  * remote computer inventory via ssh for linux/unix and via WinRM for win32 platforms
- * dedicated web interface to manage netdiscovery and netinventory tasks
 
 Other planned features:
  * MSI package signing
