@@ -15,7 +15,7 @@ It was initially forked from FusionInventory Agent v2.6 but includes many featur
    * start local inventory task or NetDiscovery and NetInventory tasks
    * manage dedicated credentials and IP ranges
    * manage new MibSupport Configuration plugin permitting to dynamically update a SNMP inventory
-   * manage CustomFields configuration provided by [dedicated FusionInventory plugin update](https://github.com/fusioninventory/fusioninventory-for-glpi/pull/3049)
+   * manage CustomFields configuration provided by [dedicated FusionInventory plugin update](https://github.com/fusioninventory/fusioninventory-for-glpi/pull/3049) and Fields plugin
    * basically list inventory, netdiscovery and netinventory results with CustomFields support
    * create and download an archive will all generated inventories for later usage with injector
  * Enhanced MibSupport to support Configuration plugin managed via ToolBox
