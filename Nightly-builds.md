@@ -1,4 +1,4 @@
 Glpi Agent is built every night in the case some new commits was pushed on the `develop` branch.
 
 You can download Glpi Agent nightly builds here:
-https://glpi-project.github.io/glpi-agent
+https://nightly.glpi-project.org/glpi-agent
