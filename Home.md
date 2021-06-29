@@ -19,6 +19,7 @@ It was initially forked from FusionInventory Agent v2.6 but includes many featur
    * basically list inventory, netdiscovery and netinventory results with CustomFields support
    * create and download an archive will all generated inventories for later usage with injector
  * Enhanced MibSupport to support Configuration plugin managed via ToolBox
+ * GLPI Agent protocol supporting [JSON inventory format specs](https://github.com/glpi-project/inventory_format) and [GLPI enhanced](https://github.com/glpi-project/glpi/pull/9175).
 
 Some features are still in development (as of the time of this writing):
  * remote computer inventory via ssh for linux/unix and via WinRM for win32 platforms
@@ -26,4 +27,3 @@ Some features are still in development (as of the time of this writing):
 Other planned features:
  * MSI package signing
  * PKG MacOSX signing
- * new GLPI server protocol support
