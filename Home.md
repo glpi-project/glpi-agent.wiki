@@ -7,6 +7,7 @@ As it is based on [FusionInventory agent](https://github.com/fusioninventory/fus
 It was initially forked from FusionInventory Agent v2.6 but includes many features:
  * windows packaging is automatically built into MSI format and based on the same processes than [Strawberry Perl](https://strawberryperl.com)
  * MacOSX packaging provides PKG & DMG archives supporting at least MacOSX 10.10 with latest perl & openssl included
+   * MacOSX Big Sur is also supported and dedicated packaged are built
  * linux packaging is firstly provided via a snap package (RPM & DEB will also be availables)
  * WSL virtualization support on win32
  * Fixed snap inventory on linux
