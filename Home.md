@@ -20,9 +20,20 @@ It was initially forked from FusionInventory Agent v2.6 but includes many featur
    * create and download an archive will all generated inventories for later usage with injector
  * Enhanced MibSupport to support Configuration plugin managed via ToolBox
  * GLPI Agent protocol supporting [JSON inventory format specs](https://github.com/glpi-project/inventory_format) and [GLPI enhanced](https://github.com/glpi-project/glpi/pull/9175).
+ * Databases inventory:
+   * Supported databases:
+     * **MySQL/MariaDB** if `mysql` command is found
+     * **MSSQL** if `sqlcmd` or `/opt/mssql-tools/bin/sqlcmd` command is found
+     * **PostgreSQL** if `psql` command is found
+     * **MongoDB** if `mongo` or `mongosh` command is found
+     * **Oracle** if `sqlplus` command is found
+     * [WIP] **DB2** if `db2ls` command is found
+   * Credentials can be provided by a server plugin to request remote or local database services
 
 Some features are still in development (as of the time of this writing):
- * remote computer inventory via ssh for linux/unix and via WinRM for win32 platforms
+ * remote computer inventory:
+   * via **ssh** for linux/unix
+   * via **WinRM** for win32 platforms
 
 Other planned features:
  * MSI package signing
