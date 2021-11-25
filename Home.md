@@ -30,12 +30,10 @@ It was initially forked from FusionInventory Agent v2.6 but includes many featur
      * **Oracle** if `sqlplus` command is found
      * [WIP] **DB2** if `db2ls` command is found
    * Credentials can be provided by a server plugin to request remote or local database services
-
-Some features are still in development (as of the time of this writing):
  * remote computer inventory:
    * via **ssh** for linux/unix
    * via **WinRM** for win32 platforms
+ * MSI package signing
 
 Other planned features:
- * MSI package signing
  * PKG MacOSX signing
