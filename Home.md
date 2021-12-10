@@ -5,10 +5,12 @@ GLPI Agent is an agent which can communicate with a GLPI server.
 As it is based on [FusionInventory agent](https://github.com/fusioninventory/fusioninventory-agent), it supports to communicate with [FusionInventory plugin for GLPI](https://github.com/fusioninventory/fusioninventory-agent) and will be kept fully compatible in its 1.x versions.
 
 It was initially forked from FusionInventory Agent v2.6 but includes many features:
- * windows packaging is automatically built into MSI format and based on the same processes than [Strawberry Perl](https://strawberryperl.com)
+ * Certified Windows MSI packaging based on [Strawberry Perl](https://strawberryperl.com) MSI packaging
  * MacOSX packaging provides PKG & DMG archives supporting at least MacOSX 10.10 with latest perl & openssl included
-   * MacOSX Big Sur is also supported and dedicated packaged are built
- * linux packaging is firstly provided via a snap package (RPM & DEB will also be availables)
+   * Fully Gatekeeper compliant: Binaries, packages and archives are signed and notarized
+   * Apple Silicon is also supported: Dedicated packages are tagged as `arm64` arch
+ * linux packaging is provided via a snap package and RPM & DEB packages
+   * a linux installer embedding packages and only requiring perl can simplify installation and configuration on linux platforms
  * WSL virtualization support on win32
  * Fixed snap inventory on linux
  * Bug fixes and other minor features are listed in the [changelog](https://raw.githubusercontent.com/glpi-project/glpi-agent/develop/Changes)
@@ -20,7 +22,7 @@ It was initially forked from FusionInventory Agent v2.6 but includes many featur
    * basically list inventory, netdiscovery and netinventory results with CustomFields support
    * create and download an archive will all generated inventories for later usage with injector
  * Enhanced MibSupport to support Configuration plugin managed via ToolBox
- * GLPI Agent protocol supporting [JSON inventory format specs](https://github.com/glpi-project/inventory_format) and [GLPI enhanced](https://github.com/glpi-project/glpi/pull/9175).
+ * GLPI Agent protocol supporting [JSON inventory format specs](https://github.com/glpi-project/inventory_format) and [GLPI enhanced](https://github.com/glpi-project/glpi/pull/9175), useful to be used with native inventory included in [GLPI 10](https://glpi10.com/)
  * Databases inventory:
    * Supported databases:
      * **MySQL/MariaDB** if `mysql` command is found
@@ -28,12 +30,8 @@ It was initially forked from FusionInventory Agent v2.6 but includes many featur
      * **PostgreSQL** if `psql` command is found
      * **MongoDB** if `mongo` or `mongosh` command is found
      * **Oracle** if `sqlplus` command is found
-     * [WIP] **DB2** if `db2ls` command is found
+     * **DB2** if `db2ls` command is found
    * Credentials can be provided by a server plugin to request remote or local database services
- * remote computer inventory:
+ * **Agent-less** inventory to inventory computers remotely:
    * via **ssh** for linux/unix
    * via **WinRM** for win32 platforms
- * MSI package signing
-
-Other planned features:
- * PKG MacOSX signing
