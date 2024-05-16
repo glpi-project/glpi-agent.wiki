@@ -28,7 +28,7 @@ To build your own packages or portable archives, you'll have to:
  - install Module::Install perl module with `cpan -T Module::Install`
  - install Perl::Dist::Strawberry perl module with `cpanm --notest --verbose Perl::Dist::Strawberry`
  - extract agent sources or clone the github repository
- - from the source base, run `perl contrib\windows\glpi-agent-packaging.pl --arch x64` to build for 64bits build, replace "x64" by "x86" for the 32bits build
+ - from the source base, run `perl contrib\windows\glpi-agent-packaging.pl --arch x64` to build for 64bits build, (32bits builds are not more supported since 1.8)
 
 ## MacOSX
 The macosx package builds are managed by the [contrib/macosx/glpi-agent-packaging.sh](https://github.com/glpi-project/glpi-agent/blob/develop/contrib/macosx/glpi-agent-packaging.sh) script.
